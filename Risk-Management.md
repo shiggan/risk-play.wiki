@@ -1,1 +1,3 @@
 ...
+
+http://mermaid.js.org/syntax/stateDiagram.html
